@@ -2,7 +2,8 @@ In this article we look at the minimum tasks required to connect your applicatio
 
 The following is the screenshot of the send mail page.
 
-![Office 365 iOS Unified API Connect sample screenshot](./images/iOSConnect.png)
+![O365-iOS-Unified-API-Connect](https://github.com/OfficeDev/O365-iOS-Unified-API-Connect/blob/master/readme-images/iOSConnect.png)
+
 
 This article references the [Microsoft Azure Active Directory Authentication Library (ADAL) for iOS and OSX](https://github.com/AzureAD/azure-activedirectory-library-for-objc), and the [O365-iOS-Unified-API-Connect](https://github.com/OfficeDev/O365-iOS-Unified-API-Connect) sample authenticates using this library. See this repository for more information on usage and implementation in your iOS project.
 
