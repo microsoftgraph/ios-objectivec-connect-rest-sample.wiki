@@ -106,7 +106,7 @@ The [O365-iOS-Microsoft-Graph-Connect](https://github.com/OfficeDev/O365-iOS-Mic
     NSData *postData = [self mailContent];
     
 	//Unified API endpoint for sending mail
-    NSMutableURLRequest *request = [[NSMutableURLRequest alloc] initWithURL:[NSURL URLWithString:@"https://graph.microsoft.com/beta/me/sendMail"]];
+    NSMutableURLRequest *request = [[NSMutableURLRequest alloc] initWithURL:[NSURL URLWithString:@"https://graph.microsoft.com/v1.0/me/microsoft.graph.sendmail"]];
 
     [request setHTTPMethod:@"POST"];
     [request setValue:@"application/json" forHTTPHeaderField:@"Content-Type"];
